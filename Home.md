@@ -1,8 +1,3 @@
----
-layout: page
-title: Medical Markdown
----
-
 # Medical Markdown
 
 For a general explanation of what Medical Markdown actually is and its main concepts, see the [README.md][] at the top level of the Medical Markdown repository.
