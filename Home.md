@@ -2,12 +2,12 @@
 
 For a general explanation of what Medical Markdown actually is and its main concepts, see the [README.md][] at the top level of the Medical Markdown repository.
 
-General parsing rules:
+### General parsing rules
 * Headings and Subheadings are delineated by a small number of characters, followed by a forward-slash character
 * Subsequent lines are then regarded as structured under that heading. Depending on the heading type, the content may either be paragraph text, a bulleted list, ordered list, or other form of data. See the individual data items for specifics.
 * A blank line marks the end of the section. Ignore non-printing characters such as spaces or tabs.
 
-Guide to syntax
+### Guide to syntax
 * anything in backticks '`'' is something the user types in
 * the rocket '=>'' indicates the resultant output from the parser 
 
@@ -73,7 +73,7 @@ TODO/ A todo or jobs list
 
 
 
-[README.md]: 
+[README.md]: https://github.com/open-health-hub/medical-markdown
 
 
 
