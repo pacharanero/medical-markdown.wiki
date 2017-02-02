@@ -11,7 +11,7 @@ For a general explanation of what Medical Markdown actually is and its main conc
 * anything in backticks '`'' is something the user types in
 * the rocket '=>'' indicates the resultant output from the parser 
 
-**over time I will work to make the recommended outputs compliant with FHIR messaging and/or openEHR archetypes that are available, so please for now consider the structured data expansion examples to be indicative of the concept', and not a precise mandated 'output'**
+**Over time I will work to make the recommended outputs compliant with FHIR messaging and/or openEHR archetypes that are available, so please for now consider the structured data expansion examples to be 'indicative of the concept', and not a precise mandated output or defined standard. Yet.**
 
 ## AoMRC / PRSB Core Clinical Headings ##
 
