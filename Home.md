@@ -7,14 +7,15 @@ For a general explanation of what Medical Markdown actually is and its main conc
 * Subsequent lines are then regarded as structured under that heading. Depending on the heading type, the content may either be paragraph text, a bulleted list, ordered list, or other form of data. See the individual data items for specifics.
 * A blank line marks the end of the section. Ignore non-printing characters such as spaces or tabs.
 
-### Guide to syntax
+### Guide to syntax ###
 * anything in backticks '`'' is something the user types in
 * the rocket '=>'' indicates the resultant output from the parser 
 
+**over time I will work to make the recommended outputs compliant with FHIR messaging and/or openEHR archetypes that are available, so please for now consider the structured data expansion examples to be indicative of the concept', and not a precise mandated 'output'**
 
-## Core Clinical Headings ##
+## AoMRC / PRSB Core Clinical Headings ##
 
-### `PC/` ###
+### `PC/` presenting complaint ###
 * Heading: "Presenting complaints or issues"
 * Clinical description: The list and description of the health problems and issues experienced by the patient resulting in their attendance. These may include disease state, medical condition, response and reactions to therapies. Eg blackout, dizziness, chest pain,follow up from admission, falls, a specific procedure, investigation or treatment.
 
@@ -22,7 +23,7 @@ For a general explanation of what Medical Markdown actually is and its main conc
 History of the Presenting Complaint(s)
 
 
-### `FH/` ###
+### `FH/` = family history ###
 * Heading: "Family history"
 * Clinical description: The record of relevant illness in family relations deemed to be significant to the care or health of the patient, including mental illness and suicide, genetic information etc.
 
@@ -32,8 +33,12 @@ History of the Presenting Complaint(s)
 
 The section tag `OE/` demarcates an 'On Examination' section. Within an on examination section, you can use the following tags to create structured data:
 
-`PR/` pulse rate
-example: `PR/ 87 reg` => 
+### `PR/` = pulse rate ###
+example: `PR/ 87 reg` => { "pulse": {
+                                    "rate":"87",
+                                    "units": "min-1",
+                                    "regularity": "regular"
+                                    }            
 
 
 `BP/` blood pressure 
