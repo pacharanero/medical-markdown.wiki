@@ -3,9 +3,11 @@
 For a general explanation of what Medical Markdown actually is and its main concepts, see the [README.md][] at the top level of the Medical Markdown repository.
 
 ### General parsing rules
-* Headings and Subheadings are delineated by a small number of characters, followed by a forward-slash character
+* Headings and Subheadings are delineated by a small number of characters, followed by a forward-slash character. eg `DH/`
+* They must be at the **beginning of a line** to count as a heading. This avoids inappropriate parsing of text in sentences into structured data.
 * Subsequent lines are then regarded as structured under that heading. Depending on the heading type, the content may either be paragraph text, a bulleted list, ordered list, or other form of data. See the individual data items for specifics.
-* A blank line marks the end of the section. Ignore non-printing characters such as spaces or tabs.
+* A blank newline marks the end of the section. Ignore non-printing characters such as spaces or tabs.
+* Tags are not case sensitive. `DH/` === `dh/` === `dH/` === `Dh/` (but: are there any situations where it would help for them to be case sensitive? I'm open to viewpoints here)
 
 ### Guide to syntax ###
 * anything in backticks '`'' is something the user types in
